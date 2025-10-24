@@ -1,0 +1,9 @@
+{
+  "testEnvironment": "node",
+  "preset": "ts-jest",
+  "moduleFileExtensions": ["ts", "js", "json", "node"],
+  "testMatch": ["**/dist/**/*.test.ts"],
+  "coverageDirectory": "coverage",
+  "coverageReporters": ["json", "text"],
+  "collectCoverageFrom": ["**/dist/**/*.ts", "!**/dist/**/*.test.ts", "!**/dist/index.ts"]
+}

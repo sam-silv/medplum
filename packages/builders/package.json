@@ -1,0 +1,50 @@
+{
+  "name": "@medplum/builders",
+  "version": "4.5.1",
+  "description": "Type-safe builder classes for FHIR R4 resources",
+  "keywords": [
+    "medplum",
+    "fhir",
+    "healthcare",
+    "builders",
+    "typescript"
+  ],
+  "homepage": "https://www.medplum.com/",
+  "bugs": {
+    "url": "https://github.com/medplum/medplum/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/medplum/medplum.git",
+    "directory": "packages/builders"
+  },
+  "license": "Apache-2.0",
+  "author": "Sam Silverman <sam@summerhealth.com>",
+  "sideEffects": false,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json",
+    "clean": "rimraf dist/*.js dist/*.d.ts",
+    "generate": "npx ts-node src/generate.ts",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@medplum/core": "4.5.1",
+    "@medplum/definitions": "4.5.1",
+    "@medplum/fhirtypes": "4.5.1",
+    "@types/node": "22.10.5",
+    "ts-morph": "27.0.2",
+    "typescript": "5.7.3"
+  },
+  "peerDependencies": {
+    "@medplum/fhirtypes": "^4.5.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
